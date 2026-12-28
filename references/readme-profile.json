@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 132｜Pen-and-Wash Travel: redraws the key building, street or scene of a photo as a small urban-sketch pen-and-wash illustration, with black pen or fineliner lines that wobble naturally, slightly flattened and simplified perspective, and a few flat washes in a warm limited palette of brick red, orange-brown, ochre, black and white with tiny red or yellow accents, placed like a postage stamp in wide whitespace on visible paper grain, with small, bookish poetic text in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-132 or asks for urban sketch, line-and-wash, ink-and-watercolour travel or architecture illustration from a photo.",
-  "short_description": "钢笔淡彩旅行志：用抖动的钢笔线和暖色淡彩，把照片画成邮戳大小的城市速写",
+  "short_description": "半页空白小景·钢笔淡彩·旅店晚安卡：用抖动的钢笔线和暖色淡彩，把照片画成邮戳大小的城市速写",
   "zh-CN": {
-    "name": "钢笔淡彩旅行志",
+    "name": "半页空白小景·钢笔淡彩·旅店晚安卡",
+    "old_name": "钢笔淡彩旅行志",
+    "open": "粗糙的纸面带着颗粒感，钢笔淡彩只占着半边。另一边大片空着，远远排着几行英文。",
+    "points": [
+      {
+        "title": "小人牵着一颗大太阳",
+        "text": "落日放风筝那张，左上角斜排着「A Higher Sun」，意思是更高的太阳。一根细黑线从山脚小人那儿牵出去，斜穿过落日，连着右边半空的小红风筝。人画得那么小，倒把整个太阳都牵住了。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "贴身拍的像退到了街对面",
+        "text": "抱红玫瑰走过街头那张，暖色水彩在云端和衣摆边虚散。原图占满画面的背影，在这儿缩成小小一团。人一缩，街口跟着放宽，原本的近景看着像退到了马路对面。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "淡彩别晕满整页，只在主角身边落几块，往外让它自己淡掉。颜色停了，线还在往外走，看着像画到一半抬头歇了口气。旅途照最合适：一捧红花、一轮落日，各点一块就行。",
+    "trick_prompt": "手绘粗纹米纸底，大面积空场配微缩主体；黑钢笔墨线勾结构，砖红、橙褐、赭石淡彩局部平涂且边缘虚散；留白处排少量短句。",
+    "when": "旅途随拍或桌面静物：单车、皮卡、花瓶、咖啡杯，背景暗、人杂也能用。",
     "tagline": "用带手抖的钢笔线和几笔暖色淡彩，把照片画成一张邮戳大小的城市速写。",
     "look": "照片里的建筑、街景、人物或车辆被黑色钢笔、针管笔的墨线勾出来，线条有自然的手抖和个人笔触，透视和比例略微压扁、概括，不追求精确。上色只用少量淡彩和平涂，限定在砖红、橙褐、赭石、黑、白这类暖色，偶尔一点红或黄。主体像邮戳一样小，落在带明显纸张颗粒的大片留白里；文字是几行小号、带书卷气的诗意排字，语种不限。",
     "traits": [
