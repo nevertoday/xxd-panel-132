@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 132"
   short_description: "半页空白小景·钢笔淡彩·旅店晚安卡：用抖动的钢笔线和暖色淡彩，把照片画成邮戳大小的城市速写"
-  default_prompt: "Use $xxd-panel-132 to turn my photo into Pen-and-Wash Travel artwork."
+  default_prompt: "Use $xxd-panel-132 to turn my photo into Half-Page Vignette artwork."

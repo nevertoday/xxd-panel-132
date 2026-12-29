@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 132｜Pen-and-Wash Travel
+# XXD Panel 132｜Half-Page Vignette · Pen and Wash · Hotel Goodnight Card
 
 **Sketches your photo with wobbly pen lines and a few warm washes, as a postage-stamp-sized urban sketch.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The paper is rough and grainy, and the pen-and-wash illustration takes up only half the page. The other half stays mostly empty, with a few lines of English set well apart.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A tiny person flying a giant sun"><br><strong>A tiny person flying a giant sun</strong><br>The one with a kite flying by the setting sun has “A Higher Sun” set on a slant in the upper-left corner. A fine black line runs from the tiny person at the foot of the hills, across the sun, to the small red kite in the air on the right. The person is so small, yet seems to be holding the whole sun in place.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A close-up that feels farther away"><br><strong>A close-up that feels farther away</strong><br>The one with someone carrying red roses through the street has warm watercolour washes fading softly at the edges. The large figure that filled the original photo has become a small shape here. As the person shrinks, the street corner opens up, and the close-up starts to feel as if it has moved across the road.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Let the wash fade out around the main subject instead of spreading it across the whole page. The colour fades outward, while the lines keep travelling; it feels as if the drawing paused for a breath halfway through. This works especially well for travel photos: a bunch of red flowers or a setting sun needs just one patch of colour each.
+
+Copy this line:
+
+> Hand-drawn rough-grain cream paper background, generous open space with a miniature subject; black-ink pen lines defining the structure, with sparse patches of brick-red, orange-brown and ochre wash, flat-filled with softly fading edges; a few short phrases arranged in the whitespace.
+
+**When to use it:** Good for travel snapshots or tabletop still lifes: a bicycle, pickup truck, vase or coffee cup. It also works when the background is dark or cluttered.
+
+**Formerly:** Pen-and-Wash Travel<br>**Keywords:** Stamp-sized subject · Wobbly pen line · Warm light washes · Urban sketch · Paper grain · Poetic book typography
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 132 prompt.
 
-- **What it looks like:** Buildings, streets, people or vehicles from the photo are drawn in black pen or fineliner, with a natural hand wobble and personal strokes, and perspective and proportions slightly flattened and simplified rather than exact. Colour is limited to a few light washes and flat fills in warm tones such as brick red, orange-brown, ochre, black and white, with the occasional touch of red or yellow. The subject is as small as a postage stamp, set in wide empty space with clear paper grain, and the text is a few lines of small, bookish poetic type in any language.
-- **Keywords:** Stamp-sized subject · Wobbly pen line · Warm light washes · Urban sketch · Paper grain · Poetic book typography
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
